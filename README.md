@@ -1,4 +1,4 @@
-# vertciti — WIMSE HTTP Signature Test Vectors & Authorization Verifier
+# vertciti
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,30 +64,154 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vertciti — WIMSE HTTP Signature Test Vectors & Authorization Verifier is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+vertciti is the brand of VERTCITY LLC, a New Jersey limited liability company founded by Jiahui Miao. Alongside its N=1 personal AI infrastructure work, it publishes open artifacts for verifying agent authorization: test vectors and a public benchmark for the WIMSE HTTP Message Signatures profile, backed by an individual IETF Internet-Draft (draft-miao-wimse-http-signature-test-vectors), a deterministic offline verifier, an authorization failure-mode taxonomy and a run-report template. The artifacts are GitHub repositories and Zenodo deposits. The provider states that it offers no hosted API, MCP server, A2A agent or OAuth authorization server.
 
-**Areas:** Company
+**Areas:** Company · Agent Authorization · WIMSE · HTTP Message Signatures · Test Vectors · Verification · Open Source
 
-## vertciti — WIMSE HTTP Signature Test Vectors & Authorization Verifier on APIs.io
+## vertciti on APIs.io
 
-Everything profiled for vertciti — WIMSE HTTP Signature Test Vectors & Authorization Verifier is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for vertciti is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [WIMSE HTTP Signature Test Vectors and Public Benchmark](https://apis.io/apis/vertciti-com/wimse-http-signature-test-vectors/) — Test vectors for the IETF WIMSE HTTP Message Signatures profile, made up of positive and negative decision vectors and observations, plus a public benchmark…
+- [Agent Authorization Verifier](https://apis.io/apis/vertciti-com/agent-authorization-verifier/) — Deterministic, offline verifier that checks WIMSE HTTP Signature profile material against the published test vectors. Public source code, not a hosted endpoint.
+- [vertciti v2 · admin API](https://apis.io/apis/vertciti-com/vertciti-com-v2-admin-api/) — The v2 · admin API from vertciti, for v2 · admin.
+- [vertciti v2 · committee API](https://apis.io/apis/vertciti-com/vertciti-com-v2-committee-api/) — The v2 · committee API from vertciti, for v2 · committee.
+- [vertciti v2 · deals API](https://apis.io/apis/vertciti-com/vertciti-com-v2-deals-api/) — The v2 · deals API from vertciti, for v2 · deals.
+- [vertciti v2 · documents API](https://apis.io/apis/vertciti-com/vertciti-com-v2-documents-api/) — The v2 · documents API from vertciti, for v2 · documents.
+- [vertciti v2 · intake & exports API](https://apis.io/apis/vertciti-com/vertciti-com-v2-intake-exports-api/) — The v2 · intake & exports API from vertciti, for v2 · intake & exports.
+- [vertciti v2 · portfolio API](https://apis.io/apis/vertciti-com/vertciti-com-v2-portfolio-api/) — The v2 · portfolio API from vertciti, for v2 · portfolio.
+- [vertciti v2 · underwriting API](https://apis.io/apis/vertciti-com/vertciti-com-v2-underwriting-api/) — The v2 · underwriting API from vertciti, for v2 · underwriting.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [vertciti Agentic Access](https://apis.io/agentic-access/vertciti-com/vertciti-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [DealListItem](https://apis.io/schemas/vertciti-com/vertciti-com-deal-list-item/)
+- [DealOut](https://apis.io/schemas/vertciti-com/vertciti-com-deal-out/)
+- [EvidenceIn](https://apis.io/schemas/vertciti-com/vertciti-com-evidence-in/)
+- [InstitutionalOut](https://apis.io/schemas/vertciti-com/vertciti-com-institutional-out/)
+- [OverviewOut](https://apis.io/schemas/vertciti-com/vertciti-com-overview-out/)
+- [RedTeamOut](https://apis.io/schemas/vertciti-com/vertciti-com-red-team-out/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vertciti Com Context](https://apis.io/jsonld/vertciti-com/vertciti-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [vertciti Dealdesk Overlay](https://apis.io/overlays/vertciti-com/vertciti-com-dealdesk-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [vertciti API Rules](https://apis.io/rules/vertciti-com/vertciti-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [vertciti Authentication](https://apis.io/security/vertciti-com/vertciti-com-authentication/)
+- [vertciti Domain Security](https://apis.io/security/vertciti-com/vertciti-com-domain-security/)
+- [vertciti Vulnerability Disclosure](https://apis.io/security/vertciti-com/vertciti-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [vertciti Plans Pricing](https://apis.io/plans/vertciti-com/vertciti-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [vertciti Rate Limits](https://apis.io/rate-limits/vertciti-com/vertciti-com-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://vertciti.com/apis.json)
-- [Documentation](https://vertciti.com)
+- [Website](https://vertciti.com/)
+- [Documentation](https://vertciti.com/llms.txt)
+- [Support](https://vertciti.com/contact/)
+- [Changelog](https://vertciti.com/changelog)
+- [Blog](https://vertciti.com/feed.xml)
+- [Security](https://vertciti.com/security/)
+- [Trust centre](https://vertciti.com/trust/)
+- [Terms of service](https://vertciti.com/terms/)
+- [Privacy policy](https://vertciti.com/privacy/)
+- [GitHub](https://github.com/HUIIIM)
+- [Status](https://vertciti.com/status/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/).
+**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 87.5 |
+| Contract quality | 61.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 60.0 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 23.4 |
+
+**Agent readiness 38.5** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/).
 
 ## How this profile is made
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for vertciti — WIMSE HTTP Signature Test Vectors & Authorization Verifier: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for vertciti: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
