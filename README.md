@@ -72,11 +72,10 @@ vertciti is the brand of VERTCITY LLC, a New Jersey limited liability company fo
 
 Everything profiled for vertciti is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (8)
 
 - [WIMSE HTTP Signature Test Vectors and Public Benchmark](https://apis.io/apis/vertciti-com/wimse-http-signature-test-vectors/) — Test vectors for the IETF WIMSE HTTP Message Signatures profile, made up of positive and negative decision vectors and observations, plus a public benchmark…
-- [Agent Authorization Verifier](https://apis.io/apis/vertciti-com/agent-authorization-verifier/) — Deterministic, offline verifier that checks WIMSE HTTP Signature profile material against the published test vectors. Public source code, not a hosted endpoint.
-- [vertciti v2 · admin API](https://apis.io/apis/vertciti-com/vertciti-com-v2-admin-api/) — The v2 · admin API from vertciti, for v2 · admin.
+- [vertciti v2 · admin API](https://apis.io/apis/vertciti-com/agent-authorization-verifier/) — The v2 · admin API from vertciti, for v2 · admin.
 - [vertciti v2 · committee API](https://apis.io/apis/vertciti-com/vertciti-com-v2-committee-api/) — The v2 · committee API from vertciti, for v2 · committee.
 - [vertciti v2 · deals API](https://apis.io/apis/vertciti-com/vertciti-com-v2-deals-api/) — The v2 · deals API from vertciti, for v2 · deals.
 - [vertciti v2 · documents API](https://apis.io/apis/vertciti-com/vertciti-com-v2-documents-api/) — The v2 · documents API from vertciti, for v2 · documents.
@@ -94,16 +93,28 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [vertciti Agentic Access](https://apis.io/agentic-access/vertciti-com/vertciti-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (18)
 
 The data models the API reads and writes.
 
+- [ApprovalOut](https://apis.io/schemas/vertciti-com/vertciti-com-approval-out/)
+- [AuditOut](https://apis.io/schemas/vertciti-com/vertciti-com-audit-out/)
 - [DealListItem](https://apis.io/schemas/vertciti-com/vertciti-com-deal-list-item/)
 - [DealOut](https://apis.io/schemas/vertciti-com/vertciti-com-deal-out/)
+- [DecisionOut](https://apis.io/schemas/vertciti-com/vertciti-com-decision-out/)
 - [EvidenceIn](https://apis.io/schemas/vertciti-com/vertciti-com-evidence-in/)
+- [HealthOut](https://apis.io/schemas/vertciti-com/vertciti-com-health-out/)
 - [InstitutionalOut](https://apis.io/schemas/vertciti-com/vertciti-com-institutional-out/)
+- [MeOut](https://apis.io/schemas/vertciti-com/vertciti-com-me-out/)
 - [OverviewOut](https://apis.io/schemas/vertciti-com/vertciti-com-overview-out/)
+- [PackOut](https://apis.io/schemas/vertciti-com/vertciti-com-pack-out/)
 - [RedTeamOut](https://apis.io/schemas/vertciti-com/vertciti-com-red-team-out/)
+- [TaskOut](https://apis.io/schemas/vertciti-com/vertciti-com-task-out/)
+- [TaskPatch](https://apis.io/schemas/vertciti-com/vertciti-com-task-patch/)
+- [TemplateOut](https://apis.io/schemas/vertciti-com/vertciti-com-template-out/)
+- [UserCreatedOut](https://apis.io/schemas/vertciti-com/vertciti-com-user-created-out/)
+- [UserIn](https://apis.io/schemas/vertciti-com/vertciti-com-user-in/)
+- [VerifyOut](https://apis.io/schemas/vertciti-com/vertciti-com-verify-out/)
 
 #### JSON-LD (1)
 
@@ -161,32 +172,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.9** — strong · rubric 0.30.0 · scored 2026-12-24
+**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
 | Discoverability | 87.5 |
-| Contract quality | 61.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 60.0 |
-| Developer ergonomics | 49.3 |
+| Contract quality | 61.5 |
+| Contract governance | 35.6 |
+| Operational transparency | 61.9 |
+| Developer ergonomics | 44.6 |
 | Access clarity | 23.4 |
 
-**Agent readiness 38.5** — agent-ready
+**Agent readiness 29.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | unknown |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
