@@ -72,20 +72,25 @@ vertciti is the brand of VERTCITY LLC, a New Jersey limited liability company fo
 
 Everything profiled for vertciti is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (7)
 
-- [WIMSE HTTP Signature Test Vectors and Public Benchmark](https://apis.io/apis/vertciti-com/wimse-http-signature-test-vectors/) — Test vectors for the IETF WIMSE HTTP Message Signatures profile, made up of positive and negative decision vectors and observations, plus a public benchmark…
-- [vertciti v2 · admin API](https://apis.io/apis/vertciti-com/agent-authorization-verifier/) — The v2 · admin API from vertciti, for v2 · admin.
-- [vertciti v2 · committee API](https://apis.io/apis/vertciti-com/vertciti-com-v2-committee-api/) — The v2 · committee API from vertciti, for v2 · committee.
+- [vertciti v2 · committee API](https://apis.io/apis/vertciti-com/wimse-http-signature-test-vectors/) — The v2 · committee API from vertciti, for v2 · committee.
 - [vertciti v2 · deals API](https://apis.io/apis/vertciti-com/vertciti-com-v2-deals-api/) — The v2 · deals API from vertciti, for v2 · deals.
 - [vertciti v2 · documents API](https://apis.io/apis/vertciti-com/vertciti-com-v2-documents-api/) — The v2 · documents API from vertciti, for v2 · documents.
 - [vertciti v2 · intake & exports API](https://apis.io/apis/vertciti-com/vertciti-com-v2-intake-exports-api/) — The v2 · intake & exports API from vertciti, for v2 · intake & exports.
 - [vertciti v2 · portfolio API](https://apis.io/apis/vertciti-com/vertciti-com-v2-portfolio-api/) — The v2 · portfolio API from vertciti, for v2 · portfolio.
 - [vertciti v2 · underwriting API](https://apis.io/apis/vertciti-com/vertciti-com-v2-underwriting-api/) — The v2 · underwriting API from vertciti, for v2 · underwriting.
+- [vertciti v2 · admin API](https://apis.io/apis/vertciti-com/vertciti-com-v2-admin-api/) — The v2 · admin API from vertciti, for v2 · admin.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [vertciti DealDesk MCP (candidate)](https://apis.io/servers/vertciti-com/vertciti-dealdesk-mcp-candidate/)
 
 #### Agentic access (1)
 
@@ -172,18 +177,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 54.6** — strong · rubric 0.30.0 · scored 2026-12-28
+**Kin Score 57.0** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 87.5 |
-| Contract quality | 61.5 |
+| Contract quality | 68.7 |
 | Contract governance | 35.6 |
 | Operational transparency | 61.9 |
-| Developer ergonomics | 44.6 |
+| Developer ergonomics | 45.9 |
 | Access clarity | 23.4 |
 
-**Agent readiness 29.2** — agent-ready
+**Agent readiness 32.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -197,7 +202,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
-| Agent Skills | derived (partial credit) |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
@@ -213,8 +218,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | full |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 37.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vertciti-com/](https://apis.io/providers/vertciti-com/).
 
